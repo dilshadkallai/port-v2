@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Contact Dilshad Kallai</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tell Dilshad Kallai what you need, in one sentence.">
+  <meta name="theme-color" content="#1b2ad1">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <a class="brand" href="index.html">Dilshad Kallai</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="links">Menu</button>
+    <nav class="links" id="links" aria-label="Main">
+      <a href="work.html">Work</a>
+      <a href="blog.html">Blog</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" data-link="resume">Résumé</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="top" id="write">
+      <h1 class="display edit"><del>We would be delighted to schedule an exploratory alignment session to discuss your requirements.</del> What do you need?</h1>
+      <div class="contact">
+        <form id="contact-form" action="mailto:Dilshadkallaii@gmail.com" method="post" enctype="text/plain" novalidate>
+          <p class="field"><label for="name">Your name</label><input id="name" name="name" autocomplete="name"></p>
+          <p class="field"><label for="city">Your city</label><input id="city" name="city" autocomplete="address-level2"></p>
+          <p class="field"><label for="problem">What’s the problem, in one sentence?</label><textarea id="problem" name="problem" required aria-describedby="problem-error"></textarea>
+            <span class="err" id="problem-error" role="alert" hidden>Write one sentence. It can be a rough one.</span></p>
+          <button class="btn" type="submit">Write the email</button>
+          <p>This opens your own email app with the message filled in.</p>
+        </form>
+        <div class="other">
+          <h2 class="heading">Or skip the form</h2>
+          <a class="lead u" href="mailto:Dilshadkallaii@gmail.com" data-link="email">Email</a>
+          <a class="lead u" href="contact.html" data-link="linkedin">LinkedIn</a>
+          <a class="lead u" href="contact.html" data-link="resume">Résumé</a>
+          <p>I’m in Kerala, India (UTC+5:30), and work with people in any time zone. Tell me your city and I’ll suggest the hour.</p>
+        </div>
+      </div>
+    </section>
+    <section class="top ready" id="ready" hidden>
+      <h1 class="display edit" tabindex="-1" style="outline:0"><del>Your enquiry is important to us and has been logged.</del> Your message is ready.</h1>
+      <p class="lead">It’s open in your email app. Press send there and it comes straight to me. I’ll reply myself.</p>
+      <div class="actions lead">
+        <a class="btn" href="work.html">See my work</a>
+        <button class="text-btn u" id="change" type="button">Change the message</button>
+      </div>
+      <p class="fallback">Nothing opened? Write to <a class="u" href="mailto:Dilshadkallaii@gmail.com" data-link="email">Dilshadkallaii@gmail.com</a>.</p>
+    </section>
+  </main>
+
+  <footer class="foot short">
+    <nav aria-label="Contact">
+      <a href="mailto:Dilshadkallaii@gmail.com" data-link="email">Email</a>
+      <a href="contact.html" data-link="linkedin">LinkedIn</a>
+      <a href="contact.html" data-link="resume">Résumé</a>
+      <small>© 2026 Dilshad Kallai</small>
+    </nav>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
